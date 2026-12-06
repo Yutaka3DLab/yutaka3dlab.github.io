@@ -1,0 +1,21 @@
+/* Apple TV Multi-Mount Support Hub only */
+.atv-design-grid,.atv-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.atv-design-card,.atv-guide-card,.atv-kit-panel{padding:28px;border:1px solid var(--line);border-radius:var(--radius-md);background:#fff}
+.atv-design-card h3,.atv-guide-card h3,.atv-kit-panel h3{margin:0;font-size:1.35rem}
+.atv-design-card p,.atv-guide-card p,.atv-kit-panel p{color:var(--muted)}
+.atv-design-card img{max-height:210px;margin:12px auto;object-fit:contain}
+.atv-design-card dl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:20px 0}
+.atv-design-card dl div{border-top:1px solid var(--line);padding-top:10px}
+.atv-design-card dt{color:var(--muted);font-size:.8rem}
+.atv-design-card dd{margin:0;font-weight:750}
+.atv-guide-card ol{padding-left:22px}
+.atv-guide-card li{padding-left:4px;margin-bottom:12px}
+.atv-help-note,.atv-guide-footer{margin-top:22px;padding:17px 20px;color:var(--muted);background:var(--bg-soft);border-radius:var(--radius-sm)}
+.atv-faq{display:grid;gap:12px}
+.atv-faq details{border:1px solid var(--line);border-radius:var(--radius-sm);background:#fff;padding:17px 22px}
+.atv-faq summary{cursor:pointer;font-weight:750}
+.atv-faq p{color:var(--muted);margin-bottom:0}
+.atv-jump-links{display:flex;flex-wrap:wrap;gap:10px;padding-top:18px;padding-bottom:18px}
+.atv-jump-links a{border:1px solid var(--line);border-radius:999px;padding:9px 14px;text-decoration:none;color:var(--brand);font-size:.89rem;font-weight:700}
+.atv-jump-links a:hover{background:var(--bg-soft)}
+@media(max-width:740px){.atv-design-grid,.atv-guide-grid{grid-template-columns:1fr}.atv-design-card,.atv-guide-card,.atv-kit-panel{padding:22px}}
