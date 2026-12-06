@@ -30,3 +30,7 @@
   .atv-mounting-mobile{display:grid;grid-template-columns:1fr;gap:24px}
   .atv-mounting-mobile figure{min-width:0}
 }
+
+/* Printable installation guide */
+.atv-guide-download{display:inline-flex;align-items:center;justify-content:center;margin:8px 0 4px;padding:11px 18px;border-radius:999px;background:var(--brand);color:#fff;font-weight:750;text-decoration:none}
+.atv-guide-download:hover,.atv-guide-download:focus-visible{filter:brightness(.9);color:#fff}
